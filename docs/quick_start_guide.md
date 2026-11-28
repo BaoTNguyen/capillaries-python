@@ -20,7 +20,7 @@ If you prefer to do each step manually, follow the sections below.
 ### 1. Clone and install
 
 ```bash
-git clone https://github.com/BaoTNguyen/capillaries
+git clone https://github.com/BaoTNguyen/capillaries-python capillaries
 cd capillaries
 
 # Pick an install tier:
