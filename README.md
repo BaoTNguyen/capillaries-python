@@ -1,6 +1,6 @@
 # About
 
-capillaries is part of [vascular](https://github.com/BaoTNguyen/vascular), the software factory
+capillaries is part of [vascular](https://github.com/BaoTNguyen/vascular-v1), the software factory
 monorepo. This repo acts as the engine that picks the right prompt or skill for a
 situation.
 
@@ -118,9 +118,9 @@ embedding width remains config-driven: `EMBED_DIM` defaults to 1024 and must
 match the embedding service and database schema.
 
 ```bash
-git clone https://github.com/BaoTNguyen/capillaries && cd capillaries
+git clone https://github.com/BaoTNguyen/capillaries-python capillaries && cd capillaries
 # memory-aware retrieval needs the rest of the stack: clone vascular instead
-#   git clone --recursive https://github.com/BaoTNguyen/vascular
+#   git clone --recursive https://github.com/BaoTNguyen/vascular-v1 vascular
 
 uv sync                             # core
 uv sync --extra lightweight         # + local embeddings, reranker
@@ -237,7 +237,7 @@ Retrieval works standalone. The memory-aware path takes a `MemoryFrame`, a
 contract defined by the stack's memory package rather than here, and needs that
 package installed; it says so at the point of use (`agent/api.py:_build_context_frame`)
 rather than at import. Every other reference to the contract is a string type
-annotation. [vascular](https://github.com/BaoTNguyen/vascular) installs both
+annotation. [vascular](https://github.com/BaoTNguyen/vascular-v1) installs both
 side by side.
 
 ### Tearing it down
